@@ -1,0 +1,36 @@
+/* src/styles/theme.css */
+
+/* Estilos base para el modo claro (por defecto)
+  Generalmente no se necesita mucho aquí, ya que el tema light de Bootstrap es la base.
+*/
+body {
+    background-color: var(--bs-light);
+    /* Fondo blanco */
+    color: #212529;
+    /* Texto oscuro */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/*
+  Estilos personalizados para el modo oscuro
+  Estos se aplicarán cuando <body> tenga el atributo data-bs-theme="dark"
+*/
+body[data-bs-theme="dark"] {
+    background-color: #121212;
+    /* Fondo muy oscuro para el cuerpo */
+    color: #e0e0e0;
+    /* Texto claro */
+}
+
+/* Ejemplo: Aplicar un fondo diferente a las tarjetas en modo oscuro si no se ve bien por defecto */
+body[data-bs-theme="dark"] .card {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+
+/* Ajuste de la barra de navegación para un contraste específico */
+body[data-bs-theme="dark"] .navbar {
+    background-color: #1e1e1e !important;
+    border-bottom-color: #333 !important;
+}
